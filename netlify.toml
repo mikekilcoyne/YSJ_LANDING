@@ -1,4 +1,5 @@
 [build]
   base = "."
-  publish = "."
-  command = ""
+  # Plain static site: copy the public files into dist/ (this site's deploy expects dist/).
+  command = "rm -rf dist && mkdir -p dist && cp -R index.html v1-index.html breakfast-qwest.html crow-flies.html notes.html coords.json *.png assets dist/"
+  publish = "dist"
